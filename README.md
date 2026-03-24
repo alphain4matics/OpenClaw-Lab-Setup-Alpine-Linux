@@ -9,7 +9,7 @@ This repository provides a streamlined, one-shot setup for **OpenClaw** on Alpin
 
 ## 📺 Video Guide
 For a step-by-step visual walkthrough and more informatics content, check out the official channel:
-👉 **[AlphaIn4matics on YouTube](https://www.youtube.com/@alphain4matics)**
+👉 **[Antar KADJOUH on YouTube](https://www.youtube.com/@alphain4matics)**
 
 ---
 
